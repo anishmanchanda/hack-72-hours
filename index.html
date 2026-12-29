@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>72 Hours: report crop loss in time</title><meta name="description" content="One voice note becomes a complete crop loss report, with every deadline watched. Works offline.">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1f7a4d"><link rel="icon" href="icon.svg">
+<style>
+:root{--ink:#14231c;--paper:#f7faf4;--soft:#506157;--hot:#1b6e45;--card:#fff;--tint:#e9f3e6;--line:#c9dcc6;--warn:#a33a12;--mark:#ffe08a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 'Avenir Next','Noto Sans Devanagari',system-ui,sans-serif}
+header,main{max-width:1060px;margin:auto;padding:14px 18px}header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header b{font-size:25px;letter-spacing:-.5px}header b i{font-style:normal;color:var(--hot)}header nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:11px;padding:9px 14px;min-height:44px;cursor:pointer}button.go{background:var(--hot);border-color:var(--hot);color:#fff}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:18px}
+h1{font-size:30px;line-height:1.2;margin:6px 0 14px;letter-spacing:-.5px}h2{font-size:20px;margin:0 0 10px}p{margin:0 0 10px}small,.soft{color:var(--soft);font-size:15px}
+textarea,input,select{font:inherit;width:100%;border:1px solid #9db39f;border-radius:10px;padding:10px;background:#fff;color:var(--ink);min-height:44px}textarea{min-height:92px}label{display:block;font-weight:600;margin-top:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.row>*{flex:0 1 auto}.gap input,.gap select{border:2px dashed var(--warn);background:#fff8f3}.said{font-size:15px;color:var(--soft)}.said mark{background:var(--mark);padding:0 4px;border-radius:4px}.gap .said{color:var(--warn);font-weight:600}
+#clock{background:var(--ink);color:#fff;border-radius:16px;padding:18px;margin-bottom:18px}#clock .big{font-size:46px;font-weight:750;letter-spacing:-1px;line-height:1.1}#clock.red{background:var(--warn)}#clock p{margin:6px 0 0}
+.plot{border:1px solid var(--line);border-radius:12px;padding:4px 12px 12px;margin-top:12px}.three{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:8px}
+table{width:100%;border-collapse:collapse}td{padding:9px 6px 9px 0;border-top:1px solid var(--line);vertical-align:top}.late{color:var(--warn);font-weight:700}.ok{color:var(--hot);font-weight:700}
+pre{white-space:pre-wrap;font:inherit;background:var(--tint);border-radius:12px;padding:14px;margin:10px 0}.photos{display:flex;gap:8px;flex-wrap:wrap}.photos figure{margin:0;width:120px;font-size:13px;color:var(--soft)}.photos img{width:120px;height:90px;object-fit:cover;border-radius:9px;display:block}
+.item{display:flex;width:100%;text-align:left;justify-content:space-between;gap:10px;margin-bottom:8px;align-items:center}[hidden]{display:none!important}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.three{grid-template-columns:1fr}h1{font-size:25px}header nav{margin-left:0}}
+@media print{header,button,.noprint,#clock{display:none!important}.grid{display:block}body{background:#fff}}
+</style></head><body>
+<header><b><i>72</i> Hours</b><nav><button id="lang"></button><button id="village"></button><button id="new"></button></nav></header>
+<main id="app"></main>
+<script src="rules.js"></script><script src="text.js"></script><script src="app.js"></script></body></html>

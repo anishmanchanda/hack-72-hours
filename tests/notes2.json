@@ -1,0 +1,517 @@
+[
+ {
+  "note": "कल रात ओले पड़े, मेरे खेत में गेहूं खड़ा था सर्वे नंबर 142/3 में, करीब 2 बीघा पूरी तरह बर्बाद। बच्चों की फीस इसी से देनी थी।",
+  "peril": "hail",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "142/3",
+    "crop": "wheat",
+    "area": "2 bigha"
+   }
+  ]
+ },
+ {
+  "note": "साहब, आज सुबह तक खेत में पानी भर गया, धान की फसल डूब गई। खसरा 88 है, लगभग 1.5 हेक्टेयर।",
+  "peril": "inundation",
+  "day": "2026-12-29",
+  "plots": [
+   {
+    "survey": "88",
+    "crop": "paddy",
+    "area": "1.5 hectare"
+   }
+  ]
+ },
+ {
+  "note": "न ओले, न बारिश, बस तेज़ हवा चली और मक्का गिर गया। गाटा 45/2, पूरा दो एकड़।",
+  "peril": null,
+  "day": null,
+  "plots": [
+   {
+    "survey": "45/2",
+    "crop": "maize",
+    "area": "2 acre"
+   }
+  ]
+ },
+ {
+  "note": "रात में बिजली गिरी और सरसों के खेत में आग लग गई। सर्वे 310 है, आधा बीघा जल गया।",
+  "peril": "lightning",
+  "day": null,
+  "plots": [
+   {
+    "survey": "310",
+    "crop": "mustard",
+    "area": "0.5 bigha"
+   }
+  ]
+ },
+ {
+  "note": "रामस्वरूप बोल रहा हूँ। सर्वे 77/1 में चना 1.2 हेक्टेयर और 77/2 में मसूर 0.8 हेक्टेयर, आज नीलगाय पूरा चर गई।",
+  "peril": "animal",
+  "day": "2026-12-29",
+  "plots": [
+   {
+    "survey": "77/1",
+    "crop": "gram",
+    "area": "1.2 hectare"
+   },
+   {
+    "survey": "77/2",
+    "crop": "lentil",
+    "area": "0.8 hectare"
+   }
+  ]
+ },
+ {
+  "note": "कल रात को बादल फटा, पहाड़ी गांव में मेरा बाजरे का खेत बह गया, सर्वे 9, करीब 1 एकड़।",
+  "peril": "cloudburst",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "9",
+    "crop": "pearl millet",
+    "area": "1 acre"
+   }
+  ]
+ },
+ {
+  "note": "पहाड़ से मिट्टी और पत्थर आ गए, भूस्खलन हुआ, मेरे आलू की फसल दब गई। खसरा नंबर 215/4, 40 गुंठा।",
+  "peril": "landslide",
+  "day": null,
+  "plots": [
+   {
+    "survey": "215/4",
+    "crop": "potato",
+    "area": "40 guntha"
+   }
+  ]
+ },
+ {
+  "note": "सुअर रात में घुसे और मूंग की पूरी फसल चर गए। खसरा 19, 3 बीघा।",
+  "peril": "animal",
+  "day": null,
+  "plots": [
+   {
+    "survey": "19",
+    "crop": "green gram",
+    "area": "3 bigha"
+   }
+  ]
+ },
+ {
+  "note": "बारिश से नहीं, ओले पड़ने से मेरी सोयाबीन पूरी बर्बाद हो गई। गाटा 12/7, 2 हेक्टेयर।",
+  "peril": "hail",
+  "day": null,
+  "plots": [
+   {
+    "survey": "12/7",
+    "crop": "soybean",
+    "area": "2 hectare"
+   }
+  ]
+ },
+ {
+  "note": "कल शाम बिजली गिरने से मेरे दो खेत जल गए। सर्वे 58/1 में मटर 1 बीघा, 58/2 में जौ पौन बीघा।",
+  "peril": "lightning",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "58/1",
+    "crop": "pea",
+    "area": "1 bigha"
+   },
+   {
+    "survey": "58/2",
+    "crop": "barley",
+    "area": "0.75 bigha"
+   }
+  ]
+ },
+ {
+  "note": "बाढ़ का पानी खेत में घुस गया, प्याज खत्म। खसरा 302, डेढ़ बीघा। प्रीमियम भी भरा है।",
+  "peril": "inundation",
+  "day": null,
+  "plots": [
+   {
+    "survey": "302",
+    "crop": "onion",
+    "area": "1.5 bigha"
+   }
+  ]
+ },
+ {
+  "note": "बहुत बारिश हुई, फसल खराब हो गई, कुछ नहीं बचा।",
+  "peril": null,
+  "day": null,
+  "plots": [
+   {
+    "survey": null,
+    "crop": null,
+    "area": null
+   }
+  ]
+ },
+ {
+  "note": "पड़ोसी का खेत भी बर्बाद है, हमारा भी। कल ओले पड़े थे, मेरा सर्वे 7, 2 एकड़ टमाटर। फसल बीमा का प्रीमियम भर रखा है।",
+  "peril": "hail",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "7",
+    "crop": "tomato",
+    "area": "2 acre"
+   }
+  ]
+ },
+ {
+  "note": "तेज़ हवा चली, गन्ना गिर गया। गाटा 66/9, आधा हेक्टेयर।",
+  "peril": null,
+  "day": null,
+  "plots": [
+   {
+    "survey": "66/9",
+    "crop": "sugarcane",
+    "area": "0.5 hectare"
+   }
+  ]
+ },
+ {
+  "note": "ओले नहीं, सिर्फ़ तेज़ बारिश हुई, मूंगफली खसरा 501/2 पर 4 बीघा गिर गई, घर में सब परेशान हैं।",
+  "peril": null,
+  "day": null,
+  "plots": [
+   {
+    "survey": "501/2",
+    "crop": "groundnut",
+    "area": "4 bigha"
+   }
+  ]
+ },
+ {
+  "note": "bhaiya aaj subah dekha toh poora khet mein paani bhar gaya tha, dhaan doob gaya. khasra 56 hai, around 2 acre.",
+  "peril": "inundation",
+  "day": "2026-12-29",
+  "plots": [
+   {
+    "survey": "56",
+    "crop": "paddy",
+    "area": "2 acre"
+   }
+  ]
+ },
+ {
+  "note": "kal raat ole gire, ek hi raat mein sab khatam. survey 204/1 mein sarson 1 hectare aur 204/2 mein jau 0.5 hectare. no wind, bas ole.",
+  "peril": "hail",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "204/1",
+    "crop": "mustard",
+    "area": "1 hectare"
+   },
+   {
+    "survey": "204/2",
+    "crop": "barley",
+    "area": "0.5 hectare"
+   }
+  ]
+ },
+ {
+  "note": "neelgai ne mera chana khaya, gat 13 ka, lagbhag 1 bigha. ghar ka kharcha bhi hil gaya.",
+  "peril": "animal",
+  "day": null,
+  "plots": [
+   {
+    "survey": "13",
+    "crop": "gram",
+    "area": "1 bigha"
+   }
+  ]
+ },
+ {
+  "note": "landslide hua pahad se, mitti aa gayi, mera 1.2 hectare ka khet poora dab gaya. survey 88/5, makka tha. kal dopahar ko hua.",
+  "peril": "landslide",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "88/5",
+    "crop": "maize",
+    "area": "1.2 hectare"
+   }
+  ]
+ },
+ {
+  "note": "bijli gir gayi, aag lag gayi, mera jowar ka khet jal gaya, paanch guntha. sarvey 9/9. 3 din pehle hua tha.",
+  "peril": "lightning",
+  "day": "2026-12-26",
+  "plots": [
+   {
+    "survey": "9/9",
+    "crop": "sorghum",
+    "area": "5 guntha"
+   }
+  ]
+ },
+ {
+  "note": "cloudburst hua upar wale gaon mein, khet ka paani sab bah gaya. khasra 310, 2 hectare dhan.",
+  "peril": "cloudburst",
+  "day": null,
+  "plots": [
+   {
+    "survey": "310",
+    "crop": "paddy",
+    "area": "2 hectare"
+   }
+  ]
+ },
+ {
+  "note": "rain nahi, sirf tez hawa. mera mustard gira. survey 77/3, half bigha. kal hi hua.",
+  "peril": null,
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "77/3",
+    "crop": "mustard",
+    "area": "0.5 bigha"
+   }
+  ]
+ },
+ {
+  "note": "barish ne sab kharab kar diya. 420/1 pe moong 3 bigha, 420/2 pe urad 2 bigha. kisan card ka loan bhi hai.",
+  "peril": null,
+  "day": null,
+  "plots": [
+   {
+    "survey": "420/1",
+    "crop": "green gram",
+    "area": "3 bigha"
+   },
+   {
+    "survey": "420/2",
+    "crop": "black gram",
+    "area": "2 bigha"
+   }
+  ]
+ },
+ {
+  "note": "suar raat mein ghus gaye, aloo ka khet ukhad diya. survey 14 par 40 guntha.",
+  "peril": "animal",
+  "day": null,
+  "plots": [
+   {
+    "survey": "14",
+    "crop": "potato",
+    "area": "40 guntha"
+   }
+  ]
+ },
+ {
+  "note": "ole padi thi 26 December ko, khet mein tamatar ka 1 acre, survey 3/2 hai. crop poora kharab.",
+  "peril": "hail",
+  "day": "2026-12-26",
+  "plots": [
+   {
+    "survey": "3/2",
+    "crop": "tomato",
+    "area": "1 acre"
+   }
+  ]
+ },
+ {
+  "note": "nadi ka paani khet mein aa gaya kal, field pura dooba. khasra 201 pe kapas, 1 hectare. premium bhi bhara tha, claim karna hai.",
+  "peril": "inundation",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "201",
+    "crop": "cotton",
+    "area": "1 hectare"
+   }
+  ]
+ },
+ {
+  "note": "kal badal phata, meri 2 jagah, gat 18/1 mein dhan 1 acre aur 18/2 mein makka 0.5 acre. dono barbaad.",
+  "peril": "cloudburst",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "18/1",
+    "crop": "paddy",
+    "area": "1 acre"
+   },
+   {
+    "survey": "18/2",
+    "crop": "maize",
+    "area": "0.5 acre"
+   }
+  ]
+ },
+ {
+  "note": "bijli giri khet pe, gat 1123 pe arhar lagbhag 1 bigha. pura chala gaya.",
+  "peril": "lightning",
+  "day": null,
+  "plots": [
+   {
+    "survey": "1123",
+    "crop": "pigeon pea",
+    "area": "1 bigha"
+   }
+  ]
+ },
+ {
+  "note": "Hailstorm last night. My wheat on survey 27/4 is flattened, about 3 acres. Premium paid through the bank. Family depends on it.",
+  "peril": "hail",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "27/4",
+    "crop": "wheat",
+    "area": "3 acre"
+   }
+  ]
+ },
+ {
+  "note": "No hail, just strong wind yesterday. Paddy lodged on khasra 150, 1 hectare. Neighbours also hit.",
+  "peril": null,
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "150",
+    "crop": "paddy",
+    "area": "1 hectare"
+   }
+  ]
+ },
+ {
+  "note": "Landslide came down the slope this morning and buried my whole 2 bigha of pigeon pea on survey 612.",
+  "peril": "landslide",
+  "day": "2026-12-29",
+  "plots": [
+   {
+    "survey": "612",
+    "crop": "pigeon pea",
+    "area": "2 bigha"
+   }
+  ]
+ },
+ {
+  "note": "Water got into my field on 23 December, the soybean is gone. Gata 88/2, one acre.",
+  "peril": "inundation",
+  "day": "2026-12-23",
+  "plots": [
+   {
+    "survey": "88/2",
+    "crop": "soybean",
+    "area": "1 acre"
+   }
+  ]
+ },
+ {
+  "note": "Wild pigs ruined my sugarcane, survey 201/3 and 201/4, 1 and a half hectares together. Not sure how much each.",
+  "peril": "animal",
+  "day": null,
+  "plots": [
+   {
+    "survey": "201/3",
+    "crop": "sugarcane",
+    "area": null
+   },
+   {
+    "survey": "201/4",
+    "crop": "sugarcane",
+    "area": null
+   }
+  ]
+ },
+ {
+  "note": "Cloudburst at the upper village around 5 pm on 27 Dec. My onion field at survey 9/1 got washed, 40 cent.",
+  "peril": "cloudburst",
+  "day": "2026-12-27",
+  "plots": [
+   {
+    "survey": "9/1",
+    "crop": "onion",
+    "area": "40 cent"
+   }
+  ]
+ },
+ {
+  "note": "Lightning hit near my groundnut field and fire spread into it. Khasra 77, 0.25 acre burnt.",
+  "peril": "lightning",
+  "day": null,
+  "plots": [
+   {
+    "survey": "77",
+    "crop": "groundnut",
+    "area": "0.25 acre"
+   }
+  ]
+ },
+ {
+  "note": "Rain only, nothing else. Maize on survey 540/2 is half down. Two acres, maybe more, not measured yet.",
+  "peril": null,
+  "day": null,
+  "plots": [
+   {
+    "survey": "540/2",
+    "crop": "maize",
+    "area": null
+   }
+  ]
+ },
+ {
+  "note": "Hail hit two plots yesterday: lentil on survey 19 is 1 bigha, gram on survey 20, 0.75 bigha. Both total losses.",
+  "peril": "hail",
+  "day": "2026-12-28",
+  "plots": [
+   {
+    "survey": "19",
+    "crop": "lentil",
+    "area": "1 bigha"
+   },
+   {
+    "survey": "20",
+    "crop": "gram",
+    "area": "0.75 bigha"
+   }
+  ]
+ },
+ {
+  "note": "Flood water entered the paddy at survey 330 this morning, 3 hectare. My neighbour's field too.",
+  "peril": "inundation",
+  "day": "2026-12-29",
+  "plots": [
+   {
+    "survey": "330",
+    "crop": "paddy",
+    "area": "3 hectare"
+   }
+  ]
+ },
+ {
+  "note": "Animals ate the pea crop at night. Survey 84, 0.5 acre. I have a loan to pay.",
+  "peril": "animal",
+  "day": null,
+  "plots": [
+   {
+    "survey": "84",
+    "crop": "pea",
+    "area": "0.5 acre"
+   }
+  ]
+ },
+ {
+  "note": "Hard rain on 24 December. Not hail, not cloud burst, just rain. Barley on khasra 130, 2 acre.",
+  "peril": null,
+  "day": "2026-12-24",
+  "plots": [
+   {
+    "survey": "130",
+    "crop": "barley",
+    "area": "2 acre"
+   }
+  ]
+ }
+]
