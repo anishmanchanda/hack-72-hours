@@ -135,7 +135,8 @@
     if (blank(c.start)) return c.reported ? 'wait' : 'when';
     if (c.refused) return 'refused';
     if (!c.reported) { const left = c.start + 72 * H - now; return left <= 0 ? 'late' : left < 24 * H ? 'callnow' : missing(c).length ? 'fill' : 'ready'; }
-    return clocks(c).some(k => !k.done && k.due < now) ? 'overdue' : 'wait';
+    const late = clocks(c).filter(k => !k.done && k.due < now).map(k => k.key);
+    return late.some(k => k !== 'form') ? 'overdue' : late.length ? 'formlate' : 'wait';                  // the form is the farmer's own step
   }
   // Cover notes. Null means a plain listed cause.
   function cover(c) {

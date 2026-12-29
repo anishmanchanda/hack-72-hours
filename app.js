@@ -42,7 +42,7 @@ function letter(c, lang) {
 function clockBox() {
   const t = T(), c = cur, a = Rules.advice(c, now()), n = Rules.missing(c).length, left = c.start ? c.start + 72 * Rules.H - now() : null;
   const top = c.reported || c.refused ? '' : left == null ? '' : left > 0 ? `<div class="big">${Math.floor(left / Rules.H)} ${t.h}</div><p>${t.left} · ${t.missing(n)}</p>` : `<div class="big">${t.over}</div>`;
-  return `<div id="clock" class="${['callnow', 'late', 'overdue'].includes(a) ? 'red' : ''}" role="status">${top}<p><b>${t[a]}</b></p></div>`;
+  return `<div id="clock" class="${['callnow', 'late', 'formlate', 'overdue'].includes(a) ? 'red' : ''}" role="status">${top}<p><b>${t[a]}</b></p></div>`;
 }
 function said(k, v) { const h = cur.heard[k], t = T(); return `<div class="said">${!v ? t.gap : h ? `${t.said}: <mark>${esc(h)}</mark>` : t.typed}</div>`; }
 const field = (k, label, v, input) => `<div class="${v ? '' : 'gap'}"><label for="${k}">${label}</label>${input}${said(k, v)}</div>`;
@@ -70,7 +70,7 @@ function caseView() {
 function dates(c, blank) {
   const t = T();
   if (blank) return `<table>${[['report', '72 ' + t.h, '21.5.4.1'], ['form', '7 ' + t.d, '21.5.5.1'], ['assessor', '48 ' + t.h, '21.5.7'], ['survey', '10 ' + t.d, '21.5.7'], ['pay', '15 ' + t.d, '21.5.8.4']].map(r => `<tr><td>${t.k[r[0]]}</td><td><b>${r[1]}</b></td><td class="said">${r[2]}</td></tr>`).join('')}</table>`;
-  return `<table>${Rules.clocks(c).map(k => `<tr><td>${t.k[k.key]}<div class="said">${k.para}${k.key === 'pay' ? ' · ' + t.paynote : ''}${k.alt && !k.done ? '<br>' + t.two(esc(when(k.alt.due))) : ''}</div></td><td>${k.done ? `<span class="ok">✓ ${t.doneat}</span>` : `${esc(when(k.due))}${k.due < now() ? `<br><span class="late">${t.lateby} ${span(now() - k.due)}</span>` : ''}${t.k2[k.key] ? `<br><button class="noprint" data-do="mark" data-k="${{ assessor: 'assessor', survey: 'surveyed', pay: 'paid', form: 'formSent' }[k.key]}">${t.k2[k.key]}</button>` : ''}`}</td></tr>`).join('')}</table>`;
+  return `<table>${Rules.clocks(c).map(k => `<tr><td>${t.k[k.key]}<div class="said">${k.para}${k.key === 'pay' ? ' · ' + t.paynote : ''}${k.alt && !k.done ? '<br>' + t.two(esc(when(k.alt.due))) : ''}</div></td><td>${k.done ? `<span class="ok">✓ ${t.doneat}</span>${{ report: c.reported, form: c.formSent, assessor: c.assessor, survey: c.surveyed, pay: c.paid }[k.key] ? `<br>${esc(when({ report: c.reported, form: c.formSent, assessor: c.assessor, survey: c.surveyed, pay: c.paid }[k.key]))}` : ''}` : `${esc(when(k.due))}${k.due < now() ? `<br><span class="late">${t.lateby} ${span(now() - k.due)}</span>` : ''}${t.k2[k.key] ? `<br><button class="noprint" data-do="mark" data-k="${{ assessor: 'assessor', survey: 'surveyed', pay: 'paid', form: 'formSent' }[k.key]}">${t.k2[k.key]}</button>` : ''}`}</td></tr>`).join('')}</table>`;
 }
 function villageView() {
   const t = T(), rank = c => c.reported ? 9e15 + c.reported : c.start ? c.start : -1;
@@ -94,7 +94,7 @@ function mic() {
   if (rec) return rec.stop();
   const S = window.SpeechRecognition || window.webkitSpeechRecognition; if (!S) { status = T().micnet; return render(); }
   draft = $('#note').value; const before = draft ? draft + ' ' : ''; rec = new S(); rec.lang = lang === 'hi' ? 'hi-IN' : 'en-IN'; rec.interimResults = true; rec.continuous = true; status = '…';
-  rec.onresult = e => { draft = before + [...e.results].map(r => r[0].transcript).join(' '); $('#note') && ($('#note').value = draft); };
+  rec.onresult = e => { draft = before + [...e.results].map(r => r[0].transcript.trim()).reduce((all, x) => (x.startsWith(all) ? x : all + ' ' + x), '')   /* Android repeats the whole sentence in each result */; $('#note') && ($('#note').value = draft); };
   rec.onerror = () => { status = T().micfail; }; rec.onend = () => { rec = null; if (status === '…') status = ''; draft.trim() && !status ? hear(draft) : render(); };
   rec.start(); render();
 }

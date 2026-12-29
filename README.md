@@ -6,7 +6,7 @@ Try it: https://anishmanchanda.github.io/hack-72-hours/
 
 ## What it does
 
-- Fills in only what the note says and shows the words behind each box. Anything unclear stays an empty dashed box.
+- Fills in only what the note says and shows the words behind each box. It is built to leave anything unclear as an empty dashed box.
 - Takes the earliest time the words allow. "Last night" counts from 18:00 yesterday, so the clock never shows extra time.
 - Writes what to read out on the official helpline, 14447. The farmer always makes the report.
 - After that, tracks the full form, the assessor, the survey and the payment. When a date passes or someone says no, it writes the letter.
@@ -31,7 +31,9 @@ A different AI model wrote 118 notes with an answer key. It never saw the code. 
 
 `node tests/notes.js` gives today's scores, which are higher because the code was fixed using these notes. One "wrong" date there is a mistake in the answer key.
 
-The mark was meant for recorded voice notes. These are typed, so speech in a windy field is **not tested**. Every deadline matches 50 timelines worked out separately in Python.
+A second mark was that no box is ever filled with something the farmer didn't say. It was **not met**: 2 of 40 notes in the last blind set still had a crop on the wrong plot. That rule is stricter now, but it hasn't had a new blind test.
+
+The first mark was meant for recorded voice notes. These are typed, so speech in a windy field is **not tested**. Every deadline matches 50 timelines worked out separately in Python.
 
 ## The rules it uses
 

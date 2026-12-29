@@ -19,5 +19,6 @@ test('advice', () => {
   const full = { peril: 'hail', start: now - 10 * R.H, plots: [{ survey: '1', crop: 'wheat', area: '1 acre' }], id: '9' };
   assert.equal(R.advice(full, now), 'ready'); assert.equal(R.advice({ ...full, id: '' }, now), 'fill'); assert.equal(R.advice({ ...full, start: now - 50 * R.H }, now), 'callnow'); assert.equal(R.advice({ ...full, start: now - 72 * R.H }, now), 'late');
   assert.equal(R.advice({ ...full, reported: now }, now), 'wait'); assert.equal(R.advice({ ...full, reported: now, formSent: now }, now + 49 * R.H), 'overdue');
+  assert.equal(R.advice({ ...full, reported: now, assessor: now, surveyed: now, paid: now }, now + 8 * R.D), 'formlate', 'a late form is the farmer\'s step, not the insurer\'s');
 });
 test('disputed cover is flagged', () => { assert.equal(R.cover({ peril: 'inundation', plots: [{ crop: 'paddy' }] }), 'wetcrop'); assert.equal(R.cover({ peril: 'hail', plots: [{ crop: 'paddy' }] }), null); });
